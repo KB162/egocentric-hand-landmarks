@@ -1,0 +1,15 @@
+.venv/
+.venv_wilor/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Raw input footage (too large for git)
+data/
+
+# Downloaded model weights (auto-downloaded on first run)
+models/
+
+# Generated full-length outputs — only the short share clips are committed
+annotated/*
+!annotated/share/
